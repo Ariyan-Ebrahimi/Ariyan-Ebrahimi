@@ -1,213 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ariyan Ebrahimi</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=180&section=header&text=Ariyan%20Ebrahimi&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Computer%20Engineering%20Student%20%7C%20Python%20Developer&descAlignY=55&descSize=18" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=3200&pause=900&color=3B82F6&center=true&vCenter=true&width=750&lines=Computer+Engineering+Student;Python+%26+AI+Developer;Building+Desktop+%26+Web+Applications;Exploring+AI%2C+Security+%26+Software+Engineering" />
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<br>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ariyan-ebrahimi"><img src="https://www.gitskins.com/api/section/stats?username=ariyan-ebrahimi&theme=github-dark&mode=dark" alt="ariyan-ebrahimi's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=ariyan-ebrahimi&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ariyan-ebrahimi's GitHub Streak" width="49%" />
+</p>
 
-<a href="https://github.com/Ariyan-Ebrahimi">
-  <img src="https://komarev.com/ghpvc/?username=Ariyan-Ebrahimi&label=Profile+Views&color=2563EB&style=for-the-badge" />
-</a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ariyan-ebrahimi&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ariyan-ebrahimi&theme=github-dark&mode=dark" alt="Ariyan Ebrahimi's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ariyan-ebrahimi&theme=github-dark&mode=dark" alt="ariyan-ebrahimi's Activity Graph" />
+</p>
 
-<a href="https://github.com/Ariyan-Ebrahimi?tab=followers">
-  <img src="https://img.shields.io/github/followers/Ariyan-Ebrahimi?label=Followers&style=for-the-badge&color=2563EB&logo=github" />
-</a>
+## 🛠️ Languages & Tools
 
-</div>
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
----
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## 👨‍💻 About Me
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-I'm a **Computer Engineering student** interested in building practical software and exploring technologies across **software engineering, artificial intelligence, security, and web development**.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-I enjoy turning ideas into complete applications — from designing the architecture and interface to debugging, packaging, and publishing projects.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-* 🎓 Computer Engineering Student
-* 🐍 Python Developer
-* 🤖 Interested in Artificial Intelligence & Machine Learning
-* 🔐 Interested in Software Security
-* 🖥️ Building Desktop Applications
-* 🌐 Exploring Full-Stack & Backend Development
-* 🎨 Experience with HTML, CSS & JavaScript
-* 🧠 Always learning new technologies and improving my engineering skills
-* 🔭 Currently working on **NovaPlayer**, a modern Windows desktop video player
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
-
-### Frameworks & Technologies
-
-<img src="https://skillicons.dev/icons?i=fastapi,qt,sqlite" />
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-
-### Platforms
-
-<img src="https://skillicons.dev/icons?i=windows,linux,wordpress" />
-
-</div>
-
----
-
-## 🚀 Featured Project
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ariyan-ebrahimi&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ariyan-ebrahimi&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=ariyan-ebrahimi&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-### 🔐 [LockIt](https://github.com/Ariyan-Ebrahimi/Lockit)
-
-**A modern desktop application for secure local file encryption and decryption.**
-
-Built with **Python & PySide6** and distributed as a standalone Windows application.
-
-<br>
-
-<a href="https://github.com/Ariyan-Ebrahimi/Lockit">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/Ariyan-Ebrahimi/Lockit/releases/latest">
-<img src="https://img.shields.io/badge/Download-Latest_Release-2563EB?style=for-the-badge&logo=windows&logoColor=white" />
-</a>
-
+  <!---->
 </div>
 
-<br>
-
-<center>
-
-| Feature                     | Description                                      |
-| :-------------------------- | :----------------------------------------------- |
-| 🔒 **File Encryption**      | Protect files through a simple desktop interface |
-| 🔓 **File Decryption**      | Restore encrypted files securely                 |
-| 🔑 **Password Protection**  | Password-based file protection                   |
-| 📊 **Password Strength**    | Real-time password strength feedback             |
-| 🛡️ **Local Processing**    | Encryption and decryption happen locally         |
-| 🖥️ **Modern UI**           | Clean interface built with PySide6               |
-| 🌙 **Theme Support**        | Modern dark interface                            |
-| ⚡ **Background Processing** | File operations without freezing the UI          |
-| 📦 **Windows Installer**    | Install like a standard Windows application      |
-| 🚀 **Standalone Build**     | End users do not need Python installed           |
-
-</center>
-
-<div align="center">
-
-**Python • PySide6 • Cryptography • PyInstaller • Inno Setup**
-
-</div>
-
----
-
-## 📂 Projects
-
-## 📂 Projects
-
-<div align="center">
-
-| Project                                                                              | Description                                                                                                                                        | Tech                                         |       Status      |
-| :----------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------- | :---------------: |
-| 🔐 **[LockIt](https://github.com/Ariyan-Ebrahimi/Lockit)**                           | Modern desktop application for secure local file encryption and decryption                                                                         | Python • PySide6 • Cryptography              |     ✅ Released    |
-| 🤖 **[NexaAI Telegram Bot](https://github.com/Ariyan-Ebrahimi/NexaAI-Telegram-Bot)** | AI-powered Telegram assistant with conversations, document understanding, voice processing, admin tools, usage limits, and SQLite-based management | Python • Telegram Bot API • AI APIs • SQLite |    ✅ Completed    |
-
-
-</div>
-
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ariyan-Ebrahimi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ariyan-Ebrahimi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br>
-
-
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ariyan-Ebrahimi&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,fastapi,docker,linux" />
-
-<br><br>
-
-**Machine Learning • Backend Architecture • Docker • Linux • Software Engineering**
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```text
-Building real-world applications
-Improving software architecture
-Learning AI & Machine Learning
-Exploring Backend Development
-Publishing polished open-source projects
-```
-
----
-
-## 🐍 Contributions
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ariyan-Ebrahimi/Ariyan-Ebrahimi/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Ariyan-Ebrahimi">
-<img src="https://img.shields.io/badge/GitHub-Ariyan--Ebrahimi-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Build. Learn. Improve. Repeat.
-
-*Turning ideas into software, one project at a time.*
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center"><sub>Ariyan Ebrahimi · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ariyan-ebrahimi">GitSkins</a></sub></p>
