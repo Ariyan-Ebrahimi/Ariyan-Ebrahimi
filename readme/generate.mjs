@@ -84,26 +84,22 @@ const wrap = (text, n) => text.split(' ').reduce((lines, w) => {
   return lines;
 }, []);
 
-// Every card loops on T seconds: parts appear at their own time, hold, then all clear together at clearAt.
+// Each part plays its entrance once, at its own time, when the image loads, then stays.
 const FX = {
   fade: 'opacity:0', pop: 'opacity:0;transform:scale(.2)', flip: 'opacity:0;transform:scaleX(0)',
-  drop: 'opacity:0;transform:translateY(-46px)', slide: 'opacity:0;transform:translateX(-14px)',
+  drop: 'opacity:0;transform:translateY(-46px)', slide: 'opacity:0;transform:translateX(-14px)', type: 'fill-opacity:0',
 };
-function timeline(T, clearAt) {
-  const rules = new Map();
-  const p = (s) => `${Math.min(100, Math.max(0, (s / T) * 100)).toFixed(2)}%`;
-  const add = (name, body) => { if (!rules.has(name)) rules.set(name, `@keyframes ${name}{${body}}.${name}{animation-name:${name}}`); return `k ${name}`; };
+function timeline() {
+  const rules = new Set();
   return {
-    p,
     at(s, fx = 'fade', dur = 0.4) {
-      s = Math.round(s * 20) / 20;
-      if (fx === 'type') return add(`t${Math.round(s * 20)}`, `0%,${p(s)}{fill-opacity:0}${p(s + 0.01)},${p(clearAt)}{fill-opacity:1}${p(clearAt + 0.5)},100%{fill-opacity:0}`);
-      return add(`${fx}${Math.round(s * 20)}_${Math.round(dur * 10)}`,
-        `0%,${p(s)}{${FX[fx]}}${p(s + dur)},${p(clearAt)}{opacity:1;transform:none}${p(clearAt + 0.5)},100%{opacity:0;transform:none}`);
+      const d = Math.round(s * 20), u = Math.max(1, Math.round(dur * 20));
+      rules.add(`@keyframes ${fx}{from{${FX[fx]}}}.${fx}{animation-name:${fx}}`).add(`.d${d}{animation-delay:${d / 20}s}`).add(`.u${u}{animation-duration:${u / 20}s}`);
+      return `k ${fx} d${d} u${u}`;
     },
-    custom: add,
-    css: () => `.k{animation:${T}s cubic-bezier(.2,.8,.2,1) infinite;transform-box:fill-box;transform-origin:center}`
-      + [...rules.values()].join('') + '@media (prefers-reduced-motion:reduce){.k{animation:none}}',
+    custom(name, from) { rules.add(`@keyframes ${name}{from{${from}}}.${name}{animation-name:${name}}`); return `k ${name}`; },
+    css: () => '.k{animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.8,.2,1);transform-box:fill-box;transform-origin:center}'
+      + [...rules].join('') + '@media (prefers-reduced-motion:reduce){.k{animation:none}}',
   };
 }
 
@@ -118,7 +114,7 @@ const heading = (t, x, y, label, cmd) => `<rect x="${x}" y="${y - 10}" width="10
 const cell = (x, y, s, fill, cls = '', rx = 2) => `<rect x="${r1(x)}" y="${r1(y)}" width="${s}" height="${s}" rx="${rx}" fill="${fill}"${cls ? ` class="${cls}"` : ''}/>`;
 
 function header(t) {
-  const tl = timeline(14, 11.2), out = [];
+  const tl = timeline(), out = [];
   // Avatar: 40x40 squares; brighter pixels become stronger red.
   const ax = 24, ay = 20, ap = 6, steps = [38, 62, 95, 135, 180, 225];
   out.push(`<defs><pattern id="g" x="${ax}" y="${ay}" width="${ap}" height="${ap}" patternUnits="userSpaceOnUse">${cell(0, 0, 5, t.empty, '', 1)}</pattern></defs>`,
@@ -141,10 +137,10 @@ function header(t) {
 }
 
 function about(t) {
-  const tl = timeline(12, 9.4), top = 74, gap = 28, s0 = 0.5, step = 0.45, last = top + (LOG.length - 1) * gap, len = last - top;
+  const tl = timeline(), top = 74, gap = 28, s0 = 0.5, step = 0.45, last = top + (LOG.length - 1) * gap, len = last - top;
   const out = [heading(t, 28, 38, 'about', 'git log --graph --oneline')];
-  const branch = tl.custom('branch', `0%,${tl.p(s0)}{stroke-dashoffset:${len}}${tl.p(s0 + step * (LOG.length - 1))},${tl.p(9.4)}{stroke-dashoffset:0;opacity:1}${tl.p(9.9)},100%{stroke-dashoffset:0;opacity:0}`);
-  out.push(`<line x1="40" y1="${top}" x2="40" y2="${last}" stroke="${t.red}" stroke-width="2" stroke-dasharray="${len}" class="${branch}" style="animation-timing-function:linear"/>`);
+  out.push(`<line x1="40" y1="${top}" x2="40" y2="${last}" stroke="${t.red}" stroke-width="2" stroke-dasharray="${len}" class="${tl.custom('branch', `stroke-dashoffset:${len}`)}"`
+    + ` style="animation-delay:${s0}s;animation-duration:${step * (LOG.length - 1)}s;animation-timing-function:linear"/>`);
   LOG.forEach(([msg, when], i) => {
     const y = top + i * gap, at = s0 + i * step, hash = createHash('sha1').update(msg).digest('hex').slice(0, 7);
     out.push(i ? `<circle cx="40" cy="${y}" r="5" fill="${t.red}" class="${tl.at(at, 'pop')}"/>`
@@ -156,7 +152,7 @@ function about(t) {
 }
 
 function stack(t) {
-  const tl = timeline(12, 9.6), tw = 88, th = 74, g = 10, x0 = (W - (8 * tw + 7 * g)) / 2, y0 = 60;
+  const tl = timeline(), tw = 88, th = 74, g = 10, x0 = (W - (8 * tw + 7 * g)) / 2, y0 = 60;
   const out = [heading(t, 28, 38, 'stack', `ls ~/stack | wc -l   ${STACK.length}`)];
   STACK.forEach(([slug, label, hex], i) => {
     const x = x0 + (i % 8) * (tw + g), y = y0 + Math.floor(i / 8) * (th + g);
@@ -170,7 +166,7 @@ function stack(t) {
 }
 
 function stats(t, items) {
-  const tl = timeline(12, 9.6), cols = 5, rows = 10, p = 13, gy = 96, colW = W / items.length;
+  const tl = timeline(), cols = 5, rows = 10, p = 13, gy = 96, colW = W / items.length;
   const max = Math.max(1, ...items.map((s) => s[1]));
   const out = [heading(t, 28, 38, 'stats', `gh api users/${LOGIN}`)];
   items.forEach(([label, v], i) => {
@@ -188,7 +184,7 @@ function stats(t, items) {
 }
 
 function languages(t, groups) {
-  const tl = timeline(12, 9.6), p = 20, gx = 36, gy = 60, lx = 280, out = [heading(t, 28, 38, 'languages', 'git ls-files | linguist --breakdown')];
+  const tl = timeline(), p = 20, gx = 36, gy = 60, lx = 280, out = [heading(t, 28, 38, 'languages', 'git ls-files | linguist --breakdown')];
   const colors = [1, 0.72, 0.5, 0.32].map((v) => mix(t.empty, t.red, v));
   for (let k = 0; k < 100; k++) out.push(cell(gx + (k % 10) * p, gy + Math.floor(k / 10) * p, 17, t.empty, '', 3));
   let k = 0;
@@ -204,7 +200,7 @@ function languages(t, groups) {
 }
 
 function streak(t, cal) {
-  const tl = timeline(14, 11.4), p = 14, lv = levels(t), weeks = cal.weeks, x0 = Math.round((W - (weeks.length * p - 3)) / 2), y0 = 104;
+  const tl = timeline(), p = 14, lv = levels(t), weeks = cal.weeks, x0 = Math.round((W - (weeks.length * p - 3)) / 2), y0 = 104;
   const out = [heading(t, 28, 38, 'streak', "git log --since='1 year ago'"),
     `<text x="28" y="70" font-size="12.5" class="${tl.at(0.2)}"><tspan class="r b">${cal.total}</tspan> contributions in the last year  ·  longest streak <tspan class="r b">${cal.longest.length}</tspan> days  ·  current streak <tspan class="r b">${cal.current}</tspan> days</text>`];
   const LEVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
@@ -228,7 +224,7 @@ function streak(t, cal) {
 }
 
 function project(t, p, info) {
-  const tl = timeline(12, 9.8), w = 412, lv = levels(t), out = [];
+  const tl = timeline(), w = 412, lv = levels(t), out = [];
   out.push(`<g class="${tl.at(0.2, 'slide')}"><rect x="24" y="27" width="10" height="10" rx="2" fill="${t.red}"/>`
     + `<text x="42" y="37" font-size="15"><tspan class="b">${esc(p.name)}</tspan>${info.latestRelease ? `<tspan class="m" font-size="11.5" dx="10">${esc(info.latestRelease.tagName)}</tspan>` : ''}</text></g>`);
   const bytes = createHash('sha1').update(p.repo).digest();
@@ -241,7 +237,7 @@ function project(t, p, info) {
 }
 
 function link(t, id, label) {
-  const tl = timeline(12, 9.8), w = 204, out = [];
+  const tl = timeline(), w = 204, out = [];
   const icon = {
     website: `<circle cx="31" cy="27" r="8.5" fill="none" stroke="${t.red}" stroke-width="1.8"/><ellipse cx="31" cy="27" rx="3.6" ry="8.5" fill="none" stroke="${t.red}" stroke-width="1.5"/><path d="M22.5 27h17" stroke="${t.red}" stroke-width="1.5"/>`,
     apps: `<path transform="translate(21 17) scale(.8333)" fill="${t.red}" d="${icons.android.path}"/>`,
@@ -254,14 +250,14 @@ function link(t, id, label) {
 }
 
 function section(t, label, cmd) {
-  const tl = timeline(12, 12);
+  const tl = timeline();
   return svg(t, tl, W, 40, [heading(t, 4, 26, label, cmd)], { frame: false });
 }
 
 function footer(t) {
-  const tl = timeline(12, 9.6), out = [], cmd = 'git push origin main';
+  const tl = timeline(), out = [], cmd = 'git push origin main';
   let typed = `<tspan class="r b">$ </tspan>`;
-  [...cmd].forEach((ch, i) => { typed += `<tspan class="${tl.at(0.3 + i * 0.06, 'type')}">${esc(ch)}</tspan>`; });
+  [...cmd].forEach((ch, i) => { typed += `<tspan class="${tl.at(0.3 + i * 0.06, 'type', 0.05)}">${esc(ch)}</tspan>`; });
   out.push(`<text x="28" y="40" font-size="13">${typed}</text>`);
   const t1 = 0.3 + cmd.length * 0.06 + 0.3, n = 32;
   out.push(`<text x="28" y="70" font-size="12.5" class="m ${tl.at(t1)}">Writing objects:</text>`);
